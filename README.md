@@ -31,28 +31,14 @@ curl -fsSL https://get.docker.com | sh
 apt-get install -y docker-compose-plugin
 ```
 
-### 3. Clone / upload the project
-
-```bash
-# Option A — clone from GitHub
-git clone https://github.com/your-username/speakgrade.git
-cd speakgrade
-
-# Option B — copy from your machine
-# Run this on YOUR machine (not the server):
-scp -r "c:/Anchal/Fiverr/Audio test" root@187.127.189.33:~/speakgrade
-ssh root@187.127.189.33
-cd ~/speakgrade
-```
-
-### 4. Set your Groq API key
+### 3. Set your Groq API key
 
 ```bash
 cp .env.example .env
 nano .env   # paste your GROQ_API_KEY
 ```
 
-### 5. Build and start
+### 4. Build and start
 
 ```bash
 docker compose up -d --build
